@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amor Libre</title>
+    <style>
+        /* Corrección técnica: Desplazamiento suave y compatibilidad */
+        html { scroll-behavior: smooth; }
+
+        :root {
+            --pastel-rosa: #FFD1DC;
+            --pastel-azul: #BFE9FF;
+            --pastel-lila: #E6D7FF;
+            --texto: #5D5D5D;
+            --acento: #FF8BA7;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FFF9FA;
+            color: var(--texto);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header { background-color: var(--pastel-rosa); padding: 20px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 20px; }
+        header img { width: 60px; height: 60px; border-radius: 50%; }
+
+        nav {
+            background-color: var(--pastel-azul);
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav a { text-decoration: none; color: var(--texto); font-weight: bold; }
+
+        marquee { background-color: var(--pastel-lila); padding: 10px; font-style: italic; }
+
+        main {
+            padding: 40px;
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h1, h2 { color: var(--acento); }
+        h3 { color: #8da3c4; }
+        
+        input { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ddd; border-radius: 5px; margin-bottom: 10px; }
+        button { background-color: var(--pastel-rosa); border: none; padding: 10px 20px; cursor: pointer; font-weight: bold; border-radius: 5px; margin-top: 10px; }
+        
+        .btn-inicio { 
+            display: inline-block; 
+            margin-top: 20px; 
+            background-color: var(--pastel-azul); 
+            padding: 10px 20px; 
+            text-decoration: none; 
+            color: var(--texto); 
+            font-weight: bold; 
+            border-radius: 5px; 
+        }
+
+        ul { margin-bottom: 20px; }
+        li { margin-bottom: 10px; }
+        
+        .img-content { width: 100%; border-radius: 15px; margin: 20px 0; }
+        
+        /* Espaciado superior para que el salto del enlace no quede cortado */
+        section { padding-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://i.postimg.cc/yNsjL4xN/IMG-20260530-165414.jpg" alt="Logo Amor Libre">
+    <h1>Amor Libre</h1>
+</header>
+
+<marquee>Sean bienvenidos a este espacio en donde podrás ser tu mism@, aprenderás, te comunicarás y te sentirás segur@, explorando a través de información verídica tus dudas y compartiendo experiencias en un sitio único y auténtico como 'Amor Libre'.</marquee>
+
+<nav>
+    <a href="#registro">Registro</a>
+    <a href="#quienes-somos">¿Quiénes somos?</a>
+    <a href="#contenido">Contenido</a>
+    <a href="#consejos">Consejos</a>
+    <a href="#historias">Historias</a>
+    <a href="#enlaces">Consultas</a>
+    <a href="#contactos">Contactos</a>
+    <a href="#blog">Blog</a> 
+</nav>
+
+<main>
+    <section id="registro">
+        <h2>Registro</h2>
+        <form id="registroForm">
+            <label>Nombre:</label>
+            <input type="text" id="nombre" required>
+            <label>Correo Electrónico:</label>
+            <input type="email" id="email" required>
+            <button type="submit">Enviar registro</button>
+        </form>
+        <p id="mensajeConfirmacion" style="display: none; color: #4CAF50; font-weight: bold;">¡Registro enviado!</p>
+    </section>
+
+    <section id="quienes-somos">
+        <h2>¿Quiénes somos?</h2>
+        <p>Nos presentamos, somos un equipo conformado por <strong>Jennifer Vidaña Méndez, Daniela Sarahí Torres Flores, Nellie Zamora Georgee, Stephanie Torres Huerta, Emiliano Rodríguez Castro y Fredy Rodríguez Rocha</strong> del grupo 2° "F" del Colegio Villa Rica y te mostramos nuestro sitio web creado para la materia de Cultura Digital.</p>
+        <p>Para esta actividad nosotros escogimos como problemática social la "homofobia", dicha elección se debe a que no es un tema del que se hable comúnmente y el hecho de evadir las consecuencias, el retroceso y los daños que se crean a la población (tanto la que ejerce como la que recibe ese tipo de discriminación) es preocupante, por ello planteamos como objetivo brindar un espacio donde nuestro público se sienta cómodo, libre y seguro con información verídica que garantice un pensamiento inclusivo y respetuoso ante la diversidad sexual y autenticidad de cada persona.</p>
+        <p><strong>Esperamos sea de su agrado nuestro sitio web y recuerden... ¡Sean únicos, sean auténticos, sean ustedes!</strong></p>
+        <a href="#registro" class="btn-inicio">Inicio</a>
+    </section>
+
+    <section id="contenido">
+        <h2>Contenido Informativo</h2>
+        <h3>¿Qué es la homofobia?</h3>
+        <p>La homofobia es el miedo, odio, desconfianza o incomodidad irracional hacia las personas que son (o se perciben como) lesbianas, gais, bisexuales o trans. Se manifiesta a través de prejuicios, discriminación y violencia.</p>
+        <img src="https://i.postimg.cc/fTgh4CmZ/landscape-h-Gualeguaychu-1621275061.jpg" alt="Contenido 1" class="img-content">
+        <h3>Tipos de homofobia</h3>
+        <ul>
+            <li><strong>Institucional:</strong> Leyes, políticas o religiones que discriminan o no protegen los derechos de la comunidad.</li>
+            <li><strong>Interpersonal:</strong> Ataques físicos, verbales o insultos directos entre individuos.</li>
+            <li><strong>Internalizada:</strong> Cuando una persona LGBTQ+ acepta los prejuicios sociales y siente vergüenza o rechazo hacia sí misma.</li>
+            <li><strong>Cultural/Sistémica:</strong> Normas sociales "invisibles" que asumen que la heterosexualidad es la única forma válida de vivir.</li>
+        </ul>
+        <img src="https://i.postimg.cc/ncK0BhV7/lucha-contra-la-homofobia.jpg" alt="Contenido 2" class="img-content">
+        <h3>Consecuencias de la Homofobia</h3>
+        <ul>
+            <li><strong>Salud Mental:</strong> Aumento de los niveles de ansiedad, depresión, estrés crónico y tasas más altas de ideación suicida debido al rechazo.</li>
+            <li><strong>Aislamiento Social:</strong> Miedo a salir del armario, lo que genera soledad y pérdida de redes de apoyo familiares.</li>
+            <li><strong>Violencia Física:</strong> Crímenes de odio que ponen en riesgo la integridad física y la vida de las personas.</li>
+            <li><strong>Barreras Laborales y Educativas:</strong> Deserción escolar por acoso (bullying) y dificultades para acceder a empleos dignos o ascensos.</li>
+        </ul>
+        <a href="#registro" class="btn-inicio">Inicio</a>
+    </section>
+
+    <section id="consejos">
+        <h2>Consejos</h2>
+        <p>Si eres un miembro de esta comunidad mereces ser tratado de la misma manera que cualquier otra persona y ser valorado, pero aún así eso no te exhibe de que te genere cierta inseguridad el revelar tu verdadera identidad, esto es algo completamente valido y es algo dificil de superar dependiendo de la persona, pero vale la pena cuando te sientes liberado, algunos consejos que te otorgaremos para que puedas empezar a valorarte son:</p>
+        <ol>
+            <li><strong>Dale espacio a tu identidad:</strong> No necesitas tener las palabras perfectas para describir tu identidad, cada persona vive su proceso a su propio tiempo, y eso está bien.</li>
+            <li><strong>Rodeate de gente que sume:</strong> Busca amistades o espacios seguros donde puedas ser tu sin miedo a ser juzgado.</li>
+            <li><strong>Cuida como te hablas a ti mismo:</strong> Si te descubres pensando cosas negativas sobre ti, intenta responderte como lo harías con un buen amigo, con respeto y paciencia.</li>
+            <li><strong>Informate y conecta con historias similares:</strong> Hacer esto puede causar que ya no te sientas solo y te des cuenta que por lo que estas pasando es algo normal y miles de personas han pasado por algo similar.</li>
+            <li><strong>Celebra lo pequeño:</strong> Aceptar quien eres no siempre ocurre de golpe, a veces empieza con pequeños detalles con grandes diferencias.</li>
+            <li><strong>Busca apoyo si lo necesitas:</strong> Hablar con un terapeuta no es signo de debilidad, puede serte muy útil para empezar a aceptar tu identidad.</li>
+            <li><strong>Recuerda que eres valioso:</strong> Sin importar lo que te digan o si te aprueban o desaprueban, eso no define tu valor como persona.</li>
+        </ol>
+        <a href="#registro" class="btn-inicio">Inicio</a>
+    </section>
+
+    <section id="historias">
+        <h2>Historias y novedades</h2>
+        <p>Todos hemos tenido ese momento de duda, miedo o incertidumbre. Pero también hemos encontrado la libertad de ser quienes somos. En este espacio compartimos los relatos de personas que, como tú, decidieron abrazar su verdad. Lee sus vivencias, inspírate en su valentía y recuerda que tu historia también merece ser contada.</p>
+        <h3>Desde el corazón de Osael:</h3>
+        <p>Osael trabajaba en una firma de consultoría muy tradicional. Durante una década, perfeccionó el arte de la "neutralidad": no hablaba de su vida privada, evitaba los pronombres masculinos al referirse a sus parejas y se vestía con una rigidez casi militar. Su mayor miedo era que, si se mostraba "demasiado fuera de la norma", sus clientes dejarían de confiar en su juicio técnico.</p>
+        <p>El punto de quiebre ocurrió durante una cena de negocios internacional. Un cliente importante hizo un comentario despectivo sobre un colega que era "obviamente gay", asumiendo que Osael, por su apariencia seria y reservada, compartiría su prejuicio. En ese momento, sintió el peso de diez años de silencio. En lugar de reír o callar, respondió con una calma absoluta:</p>
+        <p>"En realidad, me identifico plenamente con ese colega. Y le aseguro que su orientación no afecta en lo más mínimo la excelencia de los resultados que le estamos entregando hoy".</p>
+        <p>El silencio en la mesa fue total. Pensó que ese sería el fin de su carrera en la firma. Sin embargo, lo que sucedió después fue inesperado: el cliente, aunque incómodo, pidió disculpas y la conversación volvió al trabajo. Pero el verdadero cambio fue interno.</p>
+        <p>Dejó de usar la "armadura" de la neutralidad. Empezó a mentorizar a jóvenes talentos LGBT+ que entraban a la empresa, enseñándoles que la autenticidad no es una debilidad profesional, sino un activo. Entendió que la energía que gastaba escondiéndose era energía que ahora podía invertir en su liderazgo.</p>
+        <p>Hoy, Osael es socio de la firma. Su anécdota se cuenta en las sesiones de inducción no como una historia de rebeldía, sino como una de integridad. Descubrió que ser un líder respetado no se trata de encajar en un molde, sino de ser lo suficientemente valiente para romperlo y demostrar que la excelencia y la identidad caminan de la mano.</p>
+        <h3>La doble máscara [Adrián]:</h3>
+        <p>Adrián creció escuchando que ser gay era sinónimo de debilidad o de "perder el respeto". Por eso, se construyó una personalidad de hierro. Era el primero en llegar, el que nunca se quejaba y el que hacía los chistes más pesados para evitar que las sospechas recayeran sobre él. Se sentía como un impostor en su propia vida, convencido de que si alguien descubría su verdad, todo su esfuerzo se vendría abajo.</p>
+        <p>El momento de la verdad llegó de la forma más inesperada. En una reunión familiar, tras un comentario homofóbico de un pariente, Adrián no sintió miedo, sino un cansancio profundo. Ese día decidió que no podía seguir siendo el cómplice de su propio desprecio. Se sinceró con sus padres y, aunque el rechazo inicial fue doloroso y hubo meses de silencio, algo en él cambió: el miedo dejó de ser su motor.</p>
+        <p>Esa nueva seguridad se trasladó a su trabajo. Un día, un compañero intentó usar su orientación como un insulto frente al equipo. Adrián, lejos de encogerse, lo miró de frente y le dijo:</p>
+        <p>"Mi capacidad técnica ha levantado esta planta durante cinco años. Si lo único que tienes que aportar a esta mesa es un comentario sobre mi vida privada, el que tiene un problema de profesionalismo eres tú".</p>
+        <p>Ese golpe de autoridad no solo silenció al agresor, sino que le ganó el respeto genuino de sus superiores. Adrián entendió que la discriminación solo tiene poder mientras tú le tengas miedo al "qué dirán".</p>
+        <p>Hoy, Adrián ya no gasta energía en actuar. Se dio cuenta de que ser un "hombre de carácter" no tiene nada que ver con la orientación sexual, sino con la coherencia entre lo que eres y lo que haces. Ahora lidera equipos desde la empatía y la honestidad, demostrando que la mayor ventaja competitiva de una persona es, sencillamente, no tener nada que ocultar.</p>
+        <img src="https://i.postimg.cc/zfvjswC2/dibujado-mano-detener-ilustracion-homofobia-23-2149121693.jpg" alt="Lucha contra la homofobia" class="img-content">
+        <br>
+        <a href="#registro" class="btn-inicio">Inicio</a>
+    </section>
+
+    <section id="enlaces">
+        <h2>Consultas y enlaces</h2>
+        <ul>
+            <li>Planned Parenthood. (s. f.). <em>¿Qué es la homofobia y qué es la discriminación por orientación sexual?</em> <a href="https://www.plannedparenthood.org/es/temas-de-salud/orientacion-sexual/orientacion-sexual/que-es-la-homofobia" target="_blank">Enlace aquí</a></li>
+            <li>SINDIS. (2026, 14 enero). <em>Contra la homofobia - Sistema Nacional de Información sobre Discriminación.</em> <a href="https://sindis.conapred.gob.mx/investigaciones/contra-la-homofobia/" target="_blank">Enlace aquí</a></li>
+            <li>Gobierno de México. (s. f.). <em>¿Sabías que la homofobia es violencia de género?</em> <a href="https://www.gob.mx/salud/articulos/sabias-que-la-homofobia-es-violencia-de-genero" target="_blank">Enlace aquí</a></li>
+            <li>Verduzco, I. L., & Sánchez, T. E. R. (s. f.). <em>La homofobia y su relación con la masculinidad hegemónica en México.</em> <a href="https://pepsic.bvsalud.org/scielo.php?script=sci_arttext&pid=S1946-20262011000100005" target="_blank">Enlace aquí</a></li>
+        </ul>
+        <a href="#registro" class="btn-inicio">Inicio</a>
+    </section>
+
+    <section id="contactos">
+        <h2>Contactos</h2>
+        <p><strong>No estás solx, estamos aquí para escucharte.</strong></p>
+        <p>Sabemos que dar el primer paso no siempre es fácil, pero este es un espacio seguro creado por y para nuestra comunidad. Si necesitas orientación, apoyo o simplemente alguien que entienda por lo que estás pasando, escríbenos con total confianza al número <strong>+52 1 229 895 3712</strong>. Aquí, tu identidad es respetada y tu voz es valorada. Tus datos son tratados de forma estrictamente confidencial y nunca serán compartidos.</p>
+        <a href="#registro" class="btn-inicio">Inicio</a>
+    </section>
+</main>
+
+<script>
+    document.getElementById('registroForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('mensajeConfirmacion').style.display = 'block';
+        this.reset();
+    });
+    
+</script>
+</body>
+</html>
+</html>
+<section id="Blog">
+        <h2>Blog</h2><h1 style="text-align: left;">&nbsp;<span style="background-color: #f9cb9c;"><span style="color: #990000; font-family: Dancing Script;">Amor Libre</span><span style="color: #f6b26b; font-family: Dancing Script;">&nbsp;</span></span></h1><div><span style="color: #d5a6bd; font-family: Times;"><span style="background-color: white;"><i>⭐Queridxs lectorxs, les damos la bienvenida a nuestro blog, en donde encontrarás distintas propuestas creadas por nosotros para combatir, evitar y reflexionar actos discriminatorios a causa de la homofobia, por muy sutiles que sean.</i></span></span></div><div><span style="color: #d5a6bd; font-family: Times;"><span style="background-color: white;"><i>&nbsp;</i></span></span></div><div><span style="color: #b4a7d6; font-family: Times;"><span style="background-color: white;"><i>⭐Tenemos este apartado para realizar un dinámica de votación y que así expresen si es de su agrado cada propuesta con un like o comentario.</i></span></span></div><div><span style="color: #b4a7d6; font-family: Times;"><span style="background-color: white;"><i><br /></i></span></span></div><div><span style="color: #9fc5e8; font-family: Times;"><span style="background-color: white;"><i>⭐Reflejando la importancia de su opinión y participación para nosotros. Para más información, te invitamos a darle un vistazo a nuestro sitio web.</i></span></span></div><div><span style="color: #9fc5e8; font-family: Times;"><span style="background-color: white;"><i><br /></i></span></span></div><h2 style="text-align: left;"><span><span><i><span style="background-color: #d9d2e9; color: #a64d79; font-family: Dancing Script;">Propuestas:&nbsp;</span></i></span></span></h2><div><span><span><span style="color: #6aa84f; font-family: Times;"><i style="background-color: #f1ffd4;">💚A veces soltamos frases día a día sin pensarle dos veces. El típico "ay, qué gay" o "no seas niña" cuando alguien se enoja o le da miedo algo. Casi siempre el pretexto es el mismo: "es coto, no aguanta nada". Pero si lo piensas tantito, usar la orientación de alguien como el remate de un chiste está mal. No se trata de ponernos a cancelar personas solo por eso, sino de darnos cuenta de que esas "bromas" chiquitas se van acumulando. Para alguien que apenas está descifrando quién es, escuchar que su identidad se usa como insulto todos los días está de la patada y hace que la escuela, empleo o cualquier entorno se sienta como un lugar donde tienes que actuar para encajar. Cambiar un par de palabras no cuesta nada y le puede cambiar el día por completo a alguien que la está pasando pesado.&nbsp;</i></span></span></span></div><div><span><span><span style="color: #6aa84f; font-family: Times;"><i style="background-color: #f1ffd4;">(Propuesta hecha por Jennifer y Daniela).</i></span></span></span></div><div><span><span><span style="color: #6aa84f; font-family: Times;"><div class="separator" style="clear: both; text-align: center;"><br /></div><div class="separator" style="clear: both; text-align: center;"><br /></div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi81LHs2zokkf4lYl9jibnc9QsGvi2vruYpIK1YOUPhD9V8fJqHot9PCR_Rl7s8BZBSLhY7B2YKAiPQM7zseJmbjsesd0J70M-7aX8EkY1WkPrjDD_3MWE12srr_LXdNT40e44V2U6H89Zrp_mTL7jCs7f2_Y_P-48Vb10nCTCBzrUa_T8zRU6Z6KmVFBno/s1170/1000060765.jpg" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="780" data-original-width="1170" height="213" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi81LHs2zokkf4lYl9jibnc9QsGvi2vruYpIK1YOUPhD9V8fJqHot9PCR_Rl7s8BZBSLhY7B2YKAiPQM7zseJmbjsesd0J70M-7aX8EkY1WkPrjDD_3MWE12srr_LXdNT40e44V2U6H89Zrp_mTL7jCs7f2_Y_P-48Vb10nCTCBzrUa_T8zRU6Z6KmVFBno/s320/1000060765.jpg" width="320" /></a></div><i style="background-color: #f1ffd4;"><br /></i></span></span></span></div><div><span><span><span style="color: #6aa84f; font-family: Times;"><i style="background-color: #f1ffd4;"><br /></i></span></span></span></div><div><span><span><span style="color: #6aa84f; font-family: Times;"><i style="background-color: #f1ffd4;"><br /></i></span></span></span></div><div><span style="color: #3d85c6; font-family: Times;"><i style="background-color: #cfe2f3;">💙Hacer un cambio no significa que tengas que salir a marchar con una bandera gigante si no te nace, se trata de las cosas micro que haces en el día a día. Ser unx buenx aliadx es, literal, tener empatía. Si estás con tu grupo y alguien empieza a molestar a un compañero por cómo camina, cómo habla o con quién se junta, el silencio también juega en contra. No tienes que armar los golpes ni exponerte; a veces basta con cambiar el tema, decir un "ya estuvo, ¿no?" o simplemente acercarte después con esa persona y hacerle saber que no está sola. Respetar cómo se quieren identificar, escuchar sin juzgar y no asumir la vida de los demás son cosas básicas que nos hacen una comunidad chida. Al final del día, todos queremos ir a la prepa a estudiar y pasarla bien, no a cuidarnos la espalda por ser quienes somos.&nbsp;</i></span></div><div><span style="color: #3d85c6; font-family: Times;"><i style="background-color: #cfe2f3;">(Propuesta hecha por Emiliano y Stephanie).</i></span></div><div><span style="color: #3d85c6; font-family: Times;"><i style="background-color: #cfe2f3;"><br /></i></span></div><div><span style="color: #3d85c6; font-family: Times;"><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnpoqKm8BfWaZRV-Cb5agSfFwjr3nHYzzfeLY1eyVl7hS2YKYeomBUbq3qyjO0AToAFi9kDK386zwzO35mdgRPVdqEeDp4IqtjntSUUdVY4Vwdkq-SMEu9Jnvk0lbCOEaIZYQ0kXTrH2ORSlBgmwCIKo5uzsfdPaBsB-Q1PQVsI749JscSrdhXujFk1hNW/s1024/1000060766.jpg" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="569" data-original-width="1024" height="178" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnpoqKm8BfWaZRV-Cb5agSfFwjr3nHYzzfeLY1eyVl7hS2YKYeomBUbq3qyjO0AToAFi9kDK386zwzO35mdgRPVdqEeDp4IqtjntSUUdVY4Vwdkq-SMEu9Jnvk0lbCOEaIZYQ0kXTrH2ORSlBgmwCIKo5uzsfdPaBsB-Q1PQVsI749JscSrdhXujFk1hNW/s320/1000060766.jpg" width="320" /></a></div><br /><i style="background-color: #cfe2f3;"><br /></i></span></div><div><span style="color: #3d85c6; font-family: Times;"><i style="background-color: #cfe2f3;"><br /></i></span></div><div><span style="color: #674ea7; font-family: Times;"><i style="background-color: #d9d2e9;">💜Seguro te has clavado con series tipo "Heartstopper", "Young Royals" o cualquier webtoon donde los protagonistas sufren, se enamoran y la pasan mal antes de tener su final feliz. Nos da un buen de ternura y nos encariñamos cañón con esos personajes porque vemos lo difícil que es para ellxs salir del clóset o lidiar con el miedo a que sus papás o sus amigos los rechacen. Lo curioso es que salimos de la pantalla, entramos al salón de clases, lugar de trabajo, cualquier entorno social y a veces ignoramos que hay personas viviendo exactamente esa misma historia a nuestro lado. La diversidad no es algo que solo pasa en las series de Netflix o en los trends de TikTok; está aquí, en la sociedad. La pregunta es: si fuéramos personajes de esa historia, ¿seríamos los que ayudan a que el otrx esté bien o seríamos los villanos del fondo? Nosotros decidimos qué tipo de ambiente construimos. (Propuesta hecha por Nellie y Fredy).</i></span></div><div><br /></div><div><br /></div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUpYJxAT76eYzeCVnXad7TA1rrj846x54kxlfMHcrjS0mYLSQfKz7Tke6T-x6wlJjpdKCexBYf4YnL50ks1HYQ3u_XPndlBRaBy0nyomtSfoHOMCuTYUjW1ocQBtqGPPUgx7mZSw6ateeuOm5EKU9XAt7KicDQmCrAvnnpSDPixLlxpjVFxaxQrffXHt-g/s700/1000060767.jpg" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="390" data-original-width="700" height="178" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUpYJxAT76eYzeCVnXad7TA1rrj846x54kxlfMHcrjS0mYLSQfKz7Tke6T-x6wlJjpdKCexBYf4YnL50ks1HYQ3u_XPndlBRaBy0nyomtSfoHOMCuTYUjW1ocQBtqGPPUgx7mZSw6ateeuOm5EKU9XAt7KicDQmCrAvnnpSDPixLlxpjVFxaxQrffXHt-g/s320/1000060767.jpg" width="320" /></a></div><br /><div><br /></div><div><span style="color: #674ea7; font-family: Times;"><i style="background-color: #d9d2e9;"><br /></i></span></div><div><span style="color: #3d85c6; font-family: Times;"><i style="background-color: #cfe2f3;"><br /></i></span></div>
+<!DOCTYPE html> 
+<html>
+<head>
+    <style>
+        .propuesta-container { 
+            margin-bottom: 25px; 
+            padding: 15px; 
+            border: 1px solid #ccc; 
+            border-radius: 8px; 
+            font-family: sans-serif;
+        }
+        .acciones button { 
+            cursor: pointer; 
+            margin-right: 5px; 
+            padding: 8px; 
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background: #fff;
+        }
+        .voto-desactivado { 
+            opacity: 0.5; 
+            pointer-events: none; 
+            background: #eee !important;
+        }
+        .seccion-comentarios { margin-top: 10px; padding: 10px; background: #f4f4f4; border-radius: 5px; }
+        .lista-comentarios { margin-top: 10px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+<!-- Propuesta 1 -->
+<div class="propuesta-container">
+    <h3>Propuesta 1</h3>
+    <div class="acciones">
+        <button onclick="votar(this, 'like')">💖 <span class="count">0</span></button>
+        <button onclick="votar(this, 'dislike')">❌ <span class="count">0</span></button>
+        <button onclick="toggleComentarios(this)">💬 <span class="count">0</span></button>
+    </div>
+    <div class="seccion-comentarios" style="display:none;">
+        <input type="text" placeholder="Escribe un comentario...">
+        <button onclick="publicarComentario(this)">Publicar</button>
+        <div class="lista-comentarios"></div>
+    </div>
+</div>
+
+<!-- Propuesta 2 -->
+<div class="propuesta-container">
+    <h3>Propuesta 2</h3>
+    <div class="acciones">
+        <button onclick="votar(this, 'like')">💖 <span class="count">0</span></button>
+        <button onclick="votar(this, 'dislike')">❌ <span class="count">0</span></button>
+        <button onclick="toggleComentarios(this)">💬 <span class="count">0</span></button>
+    </div>
+    <div class="seccion-comentarios" style="display:none;">
+        <input type="text" placeholder="Escribe un comentario...">
+        <button onclick="publicarComentario(this)">Publicar</button>
+        <div class="lista-comentarios"></div>
+    </div>
+</div>
+
+<!-- Propuesta 3 -->
+<div class="propuesta-container">
+    <h3>Propuesta 3</h3>
+    <div class="acciones">
+        <button onclick="votar(this, 'like')">💖 <span class="count">0</span></button>
+        <button onclick="votar(this, 'dislike')">❌ <span class="count">0</span></button>
+        <button onclick="toggleComentarios(this)">💬 <span class="count">0</span></button>
+    </div>
+    <div class="seccion-comentarios" style="display:none;">
+        <input type="text" placeholder="Escribe un comentario...">
+        <button onclick="publicarComentario(this)">Publicar</button>
+        <div class="lista-comentarios"></div>
+    </div>
+</div>
+
+<script>
+    function votar(btn, tipo) {
+        const contenedor = btn.parentElement;
+        const botones = contenedor.querySelectorAll('button');
+        const span = btn.querySelector('.count');
+        
+        span.innerText = parseInt(span.innerText) + 1;
+        botones[0].classList.add('voto-desactivado');
+        botones[1].classList.add('voto-desactivado');
+    }
+
+    function toggleComentarios(btn) {
+        const contenedor = btn.closest('.propuesta-container');
+        const caja = contenedor.querySelector('.seccion-comentarios');
+        caja.style.display = (caja.style.display === 'none') ? 'block' : 'none';
+    }
+
+    function publicarComentario(btn) {
+        const contenedor = btn.closest('.seccion-comentarios');
+        const input = contenedor.querySelector('input');
+        const lista = contenedor.querySelector('.lista-comentarios');
+        
+        if (input.value.trim() !== "") {
+            const nuevo = document.createElement('p');
+            nuevo.innerText = "• " + input.value;
+            lista.appendChild(nuevo);
+            
+            const btnComent = contenedor.parentElement.querySelector('button:nth-child(3) .count');
+            btnComent.innerText = parseInt(btnComent.innerText) + 1;
+            input.value = "";
+        }
+    }
+</script>
+</body>
+</html>
+<a href="#registro" class="btn-inicio">Inicio</a>
+    </section>
+    <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+    src="https://www.canva.com/design/DAHOGwqjx6U/2QnIlDtV7sn6fDQjkYKbDg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHOGwqjx6U&#x2F;2QnIlDtV7sn6fDQjkYKbDg&#x2F;view?utm_content=DAHOGwqjx6U&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Comprendiendo la diversidad_20260630_211440_0000.pdf</a> 
+<a href="#registro" class="btn-inicio">Inicio</a>
